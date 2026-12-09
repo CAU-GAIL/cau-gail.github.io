@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 150" font-family="system-ui, 'Noto Sans KR', sans-serif" font-size="14">
   <rect width="760" height="150" rx="14" fill="#f8f7f4"/>
-  <defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#444"/></marker></defs>
+  <defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#444"/></marker></defs>
   <g text-anchor="middle">
-    <rect x="15" y="40" width="105" height="56" rx="10" fill="#fff" stroke="#555"/><text x="67" y="65" font-weight="700">1 카메라</text><text x="67" y="84" font-size="12" fill="#555">연결·기준 비교</text>
-    <rect x="140" y="40" width="105" height="56" rx="10" fill="#fff" stroke="#555"/><text x="192" y="65" font-weight="700">2 텔레옵</text><text x="192" y="84" font-size="12" fill="#555">Home → 연결</text>
-    <rect x="265" y="40" width="105" height="56" rx="10" fill="#fff" stroke="#555"/><text x="317" y="65" font-weight="700">3 수집 목록</text><text x="317" y="84" font-size="12" fill="#555">작업·배치</text>
-    <rect x="390" y="40" width="105" height="56" rx="10" fill="#fff" stroke="#555"/><text x="442" y="65" font-weight="700">4 로봇 확인</text><text x="442" y="84" font-size="12" fill="#555">안 움직이는 점검</text>
-    <rect x="515" y="40" width="105" height="56" rx="10" fill="#eaf5ee" stroke="#1f7a4d" stroke-width="2"/><text x="567" y="65" font-weight="700">5 수집</text><text x="567" y="84" font-size="12" fill="#555">Enter·Enter·s</text>
-    <rect x="640" y="40" width="105" height="56" rx="10" fill="#fff" stroke="#555"/><text x="692" y="65" font-weight="700">6 종료</text><text x="692" y="84" font-size="12" fill="#555">Home·모터 끄기</text>
+    <rect x="12" y="38" width="108" height="60" rx="10" fill="#fff" stroke="#555"/><text x="66" y="63" font-weight="700">1 카메라</text><text x="66" y="84" font-size="11.5" fill="#555">연결·기준 비교</text>
+    <rect x="136" y="38" width="108" height="60" rx="10" fill="#fff" stroke="#555"/><text x="190" y="63" font-weight="700">2 텔레옵</text><text x="190" y="84" font-size="11.5" fill="#555">Home → 연결</text>
+    <rect x="260" y="38" width="108" height="60" rx="10" fill="#fff" stroke="#555"/><text x="314" y="63" font-weight="700">3 수집 목록</text><text x="314" y="84" font-size="11.5" fill="#555">작업·배치</text>
+    <rect x="384" y="38" width="108" height="60" rx="10" fill="#fff" stroke="#555"/><text x="438" y="63" font-weight="700">4 로봇 확인</text><text x="438" y="84" font-size="11.5" fill="#555">안 움직이는 점검</text>
+    <rect x="508" y="38" width="108" height="60" rx="10" fill="#eaf5ee" stroke="#1f7a4d" stroke-width="2"/><text x="562" y="63" font-weight="700">5 수집</text><text x="562" y="84" font-size="11.5" fill="#555">Enter·Enter·s</text>
+    <rect x="632" y="38" width="116" height="60" rx="10" fill="#fff" stroke="#555"/><text x="690" y="63" font-weight="700">6 종료</text><text x="690" y="84" font-size="11.5" fill="#555">Home·모터 끄기</text>
   </g>
-  <g stroke="#444" stroke-width="2" marker-end="url(#m)"><line x1="120" y1="68" x2="137" y2="68"/><line x1="245" y1="68" x2="262" y2="68"/><line x1="370" y1="68" x2="387" y2="68"/><line x1="495" y1="68" x2="512" y2="68"/><line x1="620" y1="68" x2="637" y2="68"/></g>
+  <g stroke="#444" stroke-width="2" marker-end="url(#m)"><line x1="121" y1="68" x2="133" y2="68"/><line x1="245" y1="68" x2="257" y2="68"/><line x1="369" y1="68" x2="381" y2="68"/><line x1="493" y1="68" x2="505" y2="68"/><line x1="617" y1="68" x2="629" y2="68"/></g>
   <text x="380" y="128" text-anchor="middle" font-size="13" fill="#555">기본은 한 단계씩 수동 · --auto 는 1→2→4→5 차례로 · 어디서든 m = 처음 메뉴</text>
 </svg>

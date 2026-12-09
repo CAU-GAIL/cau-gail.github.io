@@ -1,19 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" font-family="system-ui, 'Noto Sans KR', sans-serif" font-size="14">
   <rect width="760" height="250" rx="14" fill="#f8f7f4"/>
-  <text x="20" y="34" font-weight="700" fill="#333">녹화 한 번 (시간 →)</text>
-  <!-- recording bar -->
-  <text x="20" y="78" fill="#555">녹화</text>
-  <rect x="110" y="60" width="90" height="28" fill="#ddd"/><rect x="200" y="60" width="150" height="28" fill="#5b9bd5"/><rect x="350" y="60" width="70" height="28" fill="#ddd"/><rect x="420" y="60" width="200" height="28" fill="#5b9bd5"/><rect x="620" y="60" width="110" height="28" fill="#ddd"/>
-  <text x="155" y="79" text-anchor="middle" font-size="12">대기</text><text x="385" y="79" text-anchor="middle" font-size="12">멈칫</text><text x="675" y="79" text-anchor="middle" font-size="12">대기</text>
-  <text x="275" y="79" text-anchor="middle" font-size="12" fill="#fff">움직임</text><text x="520" y="79" text-anchor="middle" font-size="12" fill="#fff">움직임</text>
+  <text x="20" y="32" font-weight="700" fill="#333">녹화 한 번 (시간 →)</text>
+  <!-- markers on top -->
+  <text x="200" y="62" text-anchor="middle" font-size="12" fill="#c0392b">첫 움직임</text>
+  <text x="620" y="62" text-anchor="middle" font-size="12" fill="#c0392b">마지막 움직임</text>
+  <line x1="200" y1="68" x2="200" y2="226" stroke="#c0392b" stroke-dasharray="4 4"/>
+  <line x1="620" y1="68" x2="620" y2="166" stroke="#c0392b" stroke-dasharray="4 4"/>
+  <!-- recording -->
+  <text x="20" y="99" fill="#555">녹화</text>
+  <rect x="110" y="80" width="90" height="28" fill="#ddd"/><rect x="200" y="80" width="150" height="28" fill="#5b9bd5"/><rect x="350" y="80" width="70" height="28" fill="#ddd"/><rect x="420" y="80" width="200" height="28" fill="#5b9bd5"/><rect x="620" y="80" width="120" height="28" fill="#ddd"/>
+  <g text-anchor="middle" font-size="12"><text x="155" y="99">대기</text><text x="385" y="99">멈칫</text><text x="680" y="99">대기</text><text x="275" y="99" fill="#fff">움직임</text><text x="520" y="99" fill="#fff">움직임</text></g>
   <!-- raw -->
-  <text x="20" y="138" fill="#555">raw/</text>
-  <rect x="200" y="120" width="150" height="28" fill="#5b9bd5"/><rect x="350" y="120" width="70" height="28" fill="#ddd"/><rect x="420" y="120" width="200" height="28" fill="#5b9bd5"/>
-  <text x="640" y="139" font-size="12" fill="#555">앞뒤 대기만 자름</text>
+  <text x="20" y="153" fill="#555">raw/</text>
+  <rect x="200" y="134" width="150" height="28" fill="#5b9bd5"/><rect x="350" y="134" width="70" height="28" fill="#ddd"/><rect x="420" y="134" width="200" height="28" fill="#5b9bd5"/>
+  <text x="636" y="153" font-size="12" fill="#555">앞뒤 대기만 자름</text>
   <!-- processed -->
-  <text x="20" y="198" fill="#555">processed/</text>
-  <rect x="200" y="180" width="150" height="28" fill="#5b9bd5"/><rect x="350" y="180" width="200" height="28" fill="#5b9bd5"/>
-  <text x="570" y="199" font-size="12" fill="#555">중간 정지도 지움 (학습용)</text>
-  <line x1="200" y1="50" x2="200" y2="215" stroke="#c0392b" stroke-dasharray="4 4"/><line x1="620" y1="50" x2="620" y2="155" stroke="#c0392b" stroke-dasharray="4 4"/>
-  <text x="200" y="235" text-anchor="middle" font-size="12" fill="#c0392b">첫 움직임</text><text x="620" y="170" text-anchor="middle" font-size="12" fill="#c0392b">마지막 움직임</text>
+  <text x="20" y="207" fill="#555">processed/</text>
+  <rect x="200" y="188" width="150" height="28" fill="#5b9bd5"/><rect x="351" y="188" width="199" height="28" fill="#5b9bd5"/>
+  <text x="566" y="207" font-size="12" fill="#555">중간 정지도 지움 (학습용)</text>
 </svg>
