@@ -34,7 +34,7 @@ const datetime = dayjs(isModified ? modDatetime : pubDatetime).tz(
   resolveTimezone(postTimezone ?? config.site.timezone)
 );
 
-const date = datetime.format("D MMM, YYYY");
+const date = datetime.format("YYYY년 M월 D일");  // CAU-GAIL: 한국어 날짜
 ---
 
 <div

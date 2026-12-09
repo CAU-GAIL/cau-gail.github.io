@@ -20,7 +20,8 @@ pnpm preview            # dist/ 미리보기 (검색 포함)
   - `src/content.config.ts`: frontmatter 에 `authors`, `series` 추가
   - `src/utils/getPostPaths.ts`: `<폴더>/index.md` 는 URL `/posts/<폴더>`
   - `src/custom/PostMeta.astro` + `src/pages/posts/[...slug]/index.astro`: 제목 아래 작성자·시리즈 목록
-  - `src/custom/Head.astro`: KaTeX CSS. `astro.config.ts`: `remark-math`, `rehype-katex`
+  - `src/custom/Head.astro`: KaTeX CSS, Pretendard 글꼴, `src/custom/korean.css`(한글 줄바꿈·코드 글꼴). `astro.config.ts`: `remark-math`, `rehype-katex`
+  - `src/styles/theme.css`: `--font-app` 을 Pretendard 로. `src/components/Datetime.astro`: 날짜 `YYYY년 M월 D일`. `src/pages/index.astro`: 홈 소개 문구
 
 ## 글 위치
 - `src/content/posts/<YYYY-MM-DD>-<slug>/index.md` (page bundle). slug 는 영문 소문자·하이픈. URL = `/posts/<YYYY-MM-DD>-<slug>`.

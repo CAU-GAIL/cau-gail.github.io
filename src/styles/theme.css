@@ -7,7 +7,8 @@
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-border: var(--border);
-  --font-app: var(--font-google-sans-code);
+  /* CAU-GAIL: 본문은 Pretendard (코드는 src/custom/korean.css 에서 고정폭) */
+  --font-app: "Pretendard Variable", Pretendard, system-ui, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
 }
 
 /* Light theme values */
