@@ -2,7 +2,7 @@
 title: "[로봇 팔 데이터 수집 1] USB-CAN 동글 두 개로 PiPER 마스터-슬레이브 원격조종 잇기"
 date: 2026-12-09T10:00:00+09:00
 draft: true
-author: ["CAU-GAIL", "Jinho Ju"]
+author: ["kimsuckhyun", "Jinho Ju"]
 categories: ["Robotics"]
 tags: ["PiPER", "CAN", "SocketCAN", "Teleoperation", "Python"]
 series: ["Robot Arm Data Collection"]
@@ -218,4 +218,4 @@ python3 teleop_bridge.py check      # 듣기만: 두 팔 신호와 관절 차이
 
 ---
 
-작성: CAU-GAIL · 공동 작성: [Jinho Ju (@Wlsghdh)](https://github.com/Wlsghdh)
+작성: [kimsuckhyun](https://github.com/kimsuckhyun) · 공동 작성: [Jinho Ju (@Wlsghdh)](https://github.com/Wlsghdh)

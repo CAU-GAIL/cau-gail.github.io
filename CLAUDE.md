@@ -20,7 +20,7 @@ Hugo 버전은 워크플로의 `HUGO_VERSION` 과 맞춘다 (extended).
 title: "제목"
 date: 2026-12-09
 draft: true                     # 검토·승인 전까지 true
-author: ["CAU-GAIL", "Jinho Ju"]
+author: ["kimsuckhyun", "Jinho Ju"]
 categories: ["Robotics"]
 tags: ["PiPER", "CAN"]
 series: ["Robot Arm Data Collection"]   # 시리즈 글만
@@ -28,7 +28,7 @@ summary: "목록에 보일 한두 문장"
 math: false                     # 수식 쓰는 글만 true (KaTeX)
 ---
 ```
-글 끝에는 작성자 줄을 둔다: `작성: CAU-GAIL · 공동 작성: [Jinho Ju (@Wlsghdh)](https://github.com/Wlsghdh)`
+글 끝에는 작성자 줄을 둔다: `작성: [kimsuckhyun](https://github.com/kimsuckhyun) · 공동 작성: [Jinho Ju (@Wlsghdh)](https://github.com/Wlsghdh)`
 
 ## 톤
 - 한국어, 기술 블로그체(~했다/~한다). 실험 기록: 무엇을 했고, 왜 그렇게 했고, 무엇이 안 됐고, 어떻게 풀었는지.

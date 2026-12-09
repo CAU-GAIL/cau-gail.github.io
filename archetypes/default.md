@@ -2,7 +2,7 @@
 title: "{{ replace .File.ContentBaseName "-" " " | title }}"
 date: {{ .Date }}
 draft: true
-author: ["CAU-GAIL"]
+author: ["kimsuckhyun", "Jinho Ju"]
 categories: []
 tags: []
 series: []

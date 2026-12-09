@@ -2,7 +2,7 @@
 title: "[로봇 팔 데이터 수집 4] 수집 도구 만들기: 번호 메뉴, 대기 구간 자르기, 물체 배치"
 date: 2026-12-09T13:00:00+09:00
 draft: true
-author: ["CAU-GAIL", "Jinho Ju"]
+author: ["kimsuckhyun", "Jinho Ju"]
 categories: ["Robotics"]
 tags: ["PiPER", "HDF5", "Data Collection", "Python", "Tooling"]
 series: ["Robot Arm Data Collection"]
@@ -269,4 +269,4 @@ test_episode_index_skips_trash_and_log
 
 ---
 
-작성: CAU-GAIL · 공동 작성: [Jinho Ju (@Wlsghdh)](https://github.com/Wlsghdh)
+작성: [kimsuckhyun](https://github.com/kimsuckhyun) · 공동 작성: [Jinho Ju (@Wlsghdh)](https://github.com/Wlsghdh)

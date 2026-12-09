@@ -2,7 +2,7 @@
 title: "[로봇 팔 데이터 수집 3] USB 카메라 두 대 세팅기: 같은 시리얼, 15fps, 끊기는 원격 데스크톱"
 date: 2026-12-09T12:00:00+09:00
 draft: true
-author: ["CAU-GAIL", "Jinho Ju"]
+author: ["kimsuckhyun", "Jinho Ju"]
 categories: ["Robotics"]
 tags: ["V4L2", "OpenCV", "USB Camera", "Wayland", "Python"]
 series: ["Robot Arm Data Collection"]
@@ -249,4 +249,4 @@ OpenCV 창은 모니터를 직접 꽂았을 때만 `--window` 옵션으로 띄�
 
 ---
 
-작성: CAU-GAIL · 공동 작성: [Jinho Ju (@Wlsghdh)](https://github.com/Wlsghdh)
+작성: [kimsuckhyun](https://github.com/kimsuckhyun) · 공동 작성: [Jinho Ju (@Wlsghdh)](https://github.com/Wlsghdh)
