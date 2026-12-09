@@ -1,7 +1,7 @@
 ---
 title: "[로봇 팔 데이터 수집 1] USB-CAN 동글 두 개로 PiPER 마스터-슬레이브 원격조종 잇기"
 date: 2026-12-09T10:00:00+09:00
-draft: true
+draft: false
 author: ["kimsuckhyun", "Jinho Ju"]
 categories: ["Robotics"]
 tags: ["PiPER", "CAN", "SocketCAN", "Teleoperation", "Python"]

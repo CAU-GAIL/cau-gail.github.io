@@ -1,7 +1,7 @@
 ---
 title: "[로봇 팔 데이터 수집 4] 수집 도구 만들기: 번호 메뉴, 대기 구간 자르기, 물체 배치"
 date: 2026-12-09T13:00:00+09:00
-draft: true
+draft: false
 author: ["kimsuckhyun", "Jinho Ju"]
 categories: ["Robotics"]
 tags: ["PiPER", "HDF5", "Data Collection", "Python", "Tooling"]

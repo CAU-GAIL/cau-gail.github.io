@@ -1,7 +1,7 @@
 ---
 title: "[로봇 팔 데이터 수집 2] 브레이크 없는 팔 다루기: Home, 그리퍼, 모터 끄기"
 date: 2026-12-09T11:00:00+09:00
-draft: true
+draft: false
 author: ["kimsuckhyun", "Jinho Ju"]
 categories: ["Robotics"]
 tags: ["PiPER", "CAN", "Teleoperation", "Safety"]

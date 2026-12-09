@@ -1,7 +1,7 @@
 ---
 title: "[로봇 팔 데이터 수집 3] USB 카메라 두 대 세팅기: 같은 시리얼, 15fps, 끊기는 원격 데스크톱"
 date: 2026-12-09T12:00:00+09:00
-draft: true
+draft: false
 author: ["kimsuckhyun", "Jinho Ju"]
 categories: ["Robotics"]
 tags: ["V4L2", "OpenCV", "USB Camera", "Wayland", "Python"]
