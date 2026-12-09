@@ -1,30 +1,32 @@
 # CAU-GAIL 기술 블로그
 
-Astro + [AstroPaper](https://github.com/satnaing/astro-paper) 템플릿(v7, MIT, `LICENSE`). `main` 에 push 하면
-`.github/workflows/deploy.yml` 이 GitHub Pages(source = GitHub Actions)로 배포한다.
+Astro 4 + [Astro Sphere](https://github.com/markhorn-dev/astro-sphere) 템플릿(MIT, `LICENSE`). Tailwind, SolidJS, Fuse.js 검색.
+`main` 에 push 하면 `.github/workflows/deploy.yml` 이 GitHub Pages(source = GitHub Actions)로 배포한다.
 작업 범위는 이 레포 하나. 다른 레포·조직 설정·이슈 템플릿은 건드리지 않는다.
 
 ## 로컬 미리보기 / 빌드
-Node 22.23+ 와 pnpm 10 이 필요하다 (이 장비: `~/.local/bin`).
+Node 22+ 와 pnpm 10 이 필요하다 (이 장비: `~/.local/bin`).
 ```bash
 pnpm install
 pnpm dev                # 미리보기 http://localhost:4321
-pnpm run build          # astro check + build + pagefind. 에러 0 이어야 push
-pnpm preview            # dist/ 미리보기 (검색 포함)
+pnpm run build          # astro check + build. 에러 0 이어야 push
+pnpm preview            # dist/ 미리보기
 ```
+`@astrojs/sitemap` 은 3.2.1 로 고정 (최신판은 Astro 4 빌드에서 `reduce` 오류).
 
 ## 사이트 설정
-- `astro-paper.config.ts`: 제목, 언어(ko), 시간대(Asia/Seoul), 기능 켜기/끄기.
-- `src/i18n/lang/ko.ts`: 화면 문구 (한국어).
-- 우리가 바꾼 테마 코드 (업데이트할 때 다시 확인):
-  - `src/content.config.ts`: frontmatter 에 `authors`, `series` 추가
-  - `src/utils/getPostPaths.ts`: `<폴더>/index.md` 는 URL `/posts/<폴더>`
-  - `src/custom/PostMeta.astro` + `src/pages/posts/[...slug]/index.astro`: 제목 아래 작성자·시리즈 목록
-  - `src/custom/Head.astro`: KaTeX CSS, Pretendard 글꼴, `src/custom/korean.css`(한글 줄바꿈·코드 글꼴). `astro.config.ts`: `remark-math`, `rehype-katex`
-  - `src/styles/theme.css`: `--font-app` 을 Pretendard 로. `src/components/Datetime.astro`: 날짜 `YYYY년 M월 D일`. `src/pages/index.astro`: 홈 소개 문구
+- `src/consts.ts`: 사이트 제목·설명, 상단 메뉴(홈/글), 소셜 링크(GitHub).
+- 우리가 바꾼 템플릿 코드 (템플릿 업데이트 때 다시 확인):
+  - work/projects/legal 기능 삭제. `src/pages/blog` → `src/pages/posts` (URL `/posts/<폴더>`)
+  - `src/content/config.ts`: frontmatter 에 `authors`, `series` 추가
+  - `src/layouts/ArticleTopLayout.astro`: 작성자·태그·시리즈 목록. `ArticleBottomLayout.astro`: 이전/다음 글(시간순)
+  - `src/lib/utils.ts`: 날짜 `YYYY년 M월 D일`, 읽는 시간 `N분 분량`(글자 수 기준)
+  - `src/components/BaseHead.astro`: Pretendard 글꼴, KaTeX CSS. `src/styles/global.css`: 한글 줄바꿈·본문 행간
+  - `astro.config.mjs`: `site`, `remark-math`, `rehype-katex`
+  - `src/pages/index.astro`, `Footer.astro`, 검색 컴포넌트: 화면 문구 한국어
 
 ## 글 위치
-- `src/content/posts/<YYYY-MM-DD>-<slug>/index.md` (page bundle). slug 는 영문 소문자·하이픈. URL = `/posts/<YYYY-MM-DD>-<slug>`.
+- `src/content/blog/<YYYY-MM-DD>-<slug>/index.md` (page bundle). slug 는 영문 소문자·하이픈. URL = `/posts/<YYYY-MM-DD>-<slug>`.
 - 이미지·다이어그램(svg)은 같은 폴더에 두고 `![설명](./photo.jpg)`. 빌드 때 webp 로 바뀐다.
 - 영상은 번들 안에서 처리되지 않으므로 `public/media/<글 폴더>/` 에 두고 `<video>` 태그로 `/media/...` 를 쓴다.
 
@@ -32,8 +34,8 @@ pnpm preview            # dist/ 미리보기 (검색 포함)
 ```yaml
 ---
 title: "[시리즈 이름 N] 제목"
-description: "목록과 검색에 보일 한두 문장 (필수)"
-pubDatetime: 2026-12-09T10:00:00+09:00
+summary: "목록과 검색에 보일 한두 문장 (필수)"
+date: 2026-12-09T10:00:00+09:00
 tags: ["robotics", "piper"]            # 소문자 영문
 series: "Robot Arm Data Collection"    # 시리즈 글만. 같은 값끼리 묶여 목록이 뜬다
 authors:

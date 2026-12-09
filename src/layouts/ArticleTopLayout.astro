@@ -1,0 +1,87 @@
+---
+import { type CollectionEntry, getCollection } from "astro:content"
+import { formatDate, readingTime } from "@lib/utils"
+
+type Props = {
+  entry: CollectionEntry<"blog">
+}
+
+const { entry } = Astro.props
+const { data, body } = entry
+const { title, summary, date, authors, series, tags } = data
+
+// CAU-GAIL: 같은 series 값을 가진 글 목록 (오래된 순)
+const seriesPosts = series
+  ? (await getCollection("blog", ({ data }) => !data.draft && data.series === series))
+      .sort((a, b) => a.data.date.getTime() - b.data.date.getTime())
+  : []
+const seriesIndex = seriesPosts.findIndex((p) => p.slug === entry.slug)
+---
+
+<div>
+  <a href="/posts" class="group w-fit p-1.5 gap-1.5 text-sm flex items-center border rounded hover:bg-black/5 hover:dark:bg-white/10 border-black/15 dark:border-white/20 transition-colors duration-300 ease-in-out">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="stroke-current group-hover:stroke-black group-hover:dark:stroke-white">
+      <line x1="19" y1="12" x2="5" y2="12" class="scale-x-0 group-hover:scale-x-100 translate-x-3 group-hover:translate-x-0 transition-all duration-300 ease-in-out" />
+      <polyline points="12 19 5 12 12 5" class="translate-x-1 group-hover:translate-x-0 transition-all duration-300 ease-in-out" />
+    </svg>
+    <div class="w-full group-hover:text-black group-hover:dark:text-white transition-colors duration-300 ease-in-out">
+      글 목록으로
+    </div>
+  </a>
+  <div class="flex flex-wrap text-sm mt-12 gap-3 opacity-75">
+    <div class="flex items-center gap-2">
+      <svg class="size-5 stroke-current">
+        <use href="/ui.svg#calendar"/>
+      </svg>
+      {formatDate(date)}
+    </div>
+    <div class="flex items-center gap-2">
+      <svg class="size-5 stroke-current">
+        <use href="/ui.svg#book-open"/>
+      </svg>
+      {readingTime(body)}
+    </div>
+  </div>
+  <h1 class="text-3xl font-semibold text-black dark:text-white mt-2 leading-snug">
+    {title}
+  </h1>
+  <div class="mt-2">
+    {summary}
+  </div>
+
+  {authors && authors.length > 0 && (
+    <div class="mt-4 flex flex-wrap items-center gap-2 text-sm">
+      <span class="opacity-75">작성</span>
+      {authors.map((a) => (
+        a.url
+          ? <a href={a.url} target="_blank" class="px-2 py-0.5 rounded-full border border-black/15 dark:border-white/25 hover:bg-black/5 hover:dark:bg-white/15 hover:text-black hover:dark:text-white blend">{a.name}</a>
+          : <span class="px-2 py-0.5 rounded-full border border-black/15 dark:border-white/25">{a.name}</span>
+      ))}
+    </div>
+  )}
+
+  {tags.length > 0 && (
+    <ul class="flex flex-wrap mt-3 gap-1">
+      {tags.map((tag) => (
+        <li class="text-xs uppercase py-0.5 px-2 rounded bg-black/5 dark:bg-white/20 text-black/75 dark:text-white/75">{tag}</li>
+      ))}
+    </ul>
+  )}
+
+  {seriesPosts.length > 1 && (
+    <details open class="mt-6 p-4 rounded-lg border border-black/15 dark:border-white/20 text-sm">
+      <summary class="cursor-pointer font-semibold text-black dark:text-white">
+        시리즈 · {series} ({seriesIndex + 1}/{seriesPosts.length})
+      </summary>
+      <ol class="mt-3 space-y-1.5 list-decimal pl-5">
+        {seriesPosts.map((p) => (
+          <li>
+            {p.slug === entry.slug
+              ? <span class="font-semibold text-black dark:text-white">{p.data.title}</span>
+              : <a href={`/posts/${p.slug}`} class="underline decoration-[.5px] decoration-black/25 dark:decoration-white/50 underline-offset-2 hover:text-black hover:dark:text-white blend">{p.data.title}</a>}
+          </li>
+        ))}
+      </ol>
+    </details>
+  )}
+</div>
