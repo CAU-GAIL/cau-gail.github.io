@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 210" font-family="system-ui, 'Noto Sans KR', sans-serif" font-size="15">
+  <rect width="760" height="210" rx="14" fill="#f8f7f4"/>
+  <defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#444"/></marker></defs>
+  <rect x="20" y="60" width="140" height="70" rx="10" fill="#fff" stroke="#555"/><text x="90" y="90" text-anchor="middle" font-weight="700">카메라 2대</text><text x="90" y="112" text-anchor="middle" font-size="12" fill="#555">V4L2, MJPG 30fps</text>
+  <rect x="200" y="60" width="150" height="70" rx="10" fill="#fff" stroke="#555"/><text x="275" y="90" text-anchor="middle" font-weight="700">수집 프로그램</text><text x="275" y="112" text-anchor="middle" font-size="12" fill="#555">화면을 그려서 파일로</text>
+  <rect x="390" y="60" width="150" height="70" rx="10" fill="#fff8e6" stroke="#b8860b"/><text x="465" y="90" text-anchor="middle" font-weight="700">/dev/shm/*.jpg</text><text x="465" y="112" text-anchor="middle" font-size="12" fill="#555">초당 15장, 메모리</text>
+  <rect x="580" y="35" width="160" height="56" rx="10" fill="#fff" stroke="#1f7a4d" stroke-width="2"/><text x="660" y="60" text-anchor="middle" font-weight="700">web_view.py</text><text x="660" y="80" text-anchor="middle" font-size="12" fill="#555">MJPEG 스트림 :8080</text>
+  <rect x="580" y="120" width="160" height="56" rx="10" fill="#fff" stroke="#555"/><text x="660" y="146" text-anchor="middle" font-weight="700">브라우저</text><text x="660" y="166" text-anchor="middle" font-size="12" fill="#555">노트북에서 보기</text>
+  <line x1="160" y1="95" x2="196" y2="95" stroke="#444" stroke-width="2" marker-end="url(#m)"/>
+  <line x1="350" y1="95" x2="386" y2="95" stroke="#444" stroke-width="2" marker-end="url(#m)"/>
+  <line x1="540" y1="85" x2="576" y2="68" stroke="#444" stroke-width="2" marker-end="url(#m)"/>
+  <line x1="660" y1="91" x2="660" y2="116" stroke="#444" stroke-width="2" marker-end="url(#m)"/>
+  <text x="275" y="165" text-anchor="middle" font-size="13" fill="#c0392b">OpenCV 창 없음 → Wayland 에서 안 죽음</text>
+  <text x="465" y="190" text-anchor="middle" font-size="13" fill="#555">서버는 카메라를 열지 않음 → 수집과 동시에 사용</text>
+</svg>

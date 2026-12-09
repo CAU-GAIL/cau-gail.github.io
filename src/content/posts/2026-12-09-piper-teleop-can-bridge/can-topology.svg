@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="system-ui, 'Noto Sans KR', sans-serif" font-size="15">
+  <rect width="760" height="330" rx="14" fill="#f8f7f4"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#c0392b"/></marker>
+  <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#1f7a4d"/></marker></defs>
+  <text x="190" y="34" text-anchor="middle" font-weight="700" fill="#333">원래 전제: CAN 버스 하나</text>
+  <text x="570" y="34" text-anchor="middle" font-weight="700" fill="#333">우리 장비: 동글 두 개 + PC 중계</text>
+  <line x1="380" y1="20" x2="380" y2="310" stroke="#ccc" stroke-dasharray="5 5"/>
+  <!-- left -->
+  <rect x="40" y="70" width="110" height="46" rx="8" fill="#fff" stroke="#555"/><text x="95" y="99" text-anchor="middle">마스터</text>
+  <rect x="40" y="200" width="110" height="46" rx="8" fill="#fff" stroke="#555"/><text x="95" y="229" text-anchor="middle">슬레이브</text>
+  <line x1="200" y1="80" x2="200" y2="250" stroke="#1f7a4d" stroke-width="5"/>
+  <text x="212" y="170" fill="#1f7a4d" font-weight="700">CAN</text>
+  <line x1="150" y1="93" x2="200" y2="93" stroke="#555" stroke-width="2"/><line x1="150" y1="223" x2="200" y2="223" stroke="#555" stroke-width="2"/>
+  <rect x="245" y="140" width="110" height="46" rx="8" fill="#fff" stroke="#555"/><text x="300" y="168" text-anchor="middle">PC (듣기만)</text>
+  <line x1="200" y1="163" x2="245" y2="163" stroke="#555" stroke-width="2"/>
+  <text x="190" y="295" text-anchor="middle" fill="#555" font-size="13">마스터 명령이 버스를 타고 슬레이브로 바로 간다</text>
+  <!-- right -->
+  <rect x="410" y="70" width="100" height="46" rx="8" fill="#fff" stroke="#555"/><text x="460" y="99" text-anchor="middle">마스터</text>
+  <rect x="410" y="200" width="100" height="46" rx="8" fill="#fff" stroke="#555"/><text x="460" y="229" text-anchor="middle">슬레이브</text>
+  <rect x="540" y="78" width="70" height="30" rx="6" fill="#eef" stroke="#557"/><text x="575" y="98" text-anchor="middle" font-size="13">can0</text>
+  <rect x="540" y="208" width="70" height="30" rx="6" fill="#eef" stroke="#557"/><text x="575" y="228" text-anchor="middle" font-size="13">can1</text>
+  <line x1="510" y1="93" x2="540" y2="93" stroke="#555" stroke-width="2"/><line x1="510" y1="223" x2="540" y2="223" stroke="#555" stroke-width="2"/>
+  <rect x="640" y="110" width="100" height="96" rx="10" fill="#fff" stroke="#1f7a4d" stroke-width="2"/>
+  <text x="690" y="145" text-anchor="middle" font-weight="700">PC</text><text x="690" y="167" text-anchor="middle" font-size="13">teleop_bridge</text><text x="690" y="187" text-anchor="middle" font-size="12" fill="#555">프레임 그대로 전달</text>
+  <path d="M610,93 C630,93 640,120 652,128" fill="none" stroke="#1f7a4d" stroke-width="2.5" marker-end="url(#g)"/>
+  <path d="M652,190 C640,200 630,223 612,223" fill="none" stroke="#1f7a4d" stroke-width="2.5" marker-end="url(#g)"/>
+  <text x="570" y="295" text-anchor="middle" fill="#555" font-size="13">두 버스가 떨어져 있어 PC 가 양방향으로 이어 준다</text>
+</svg>
