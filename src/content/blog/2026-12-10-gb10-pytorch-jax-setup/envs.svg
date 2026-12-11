@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" font-family="system-ui, 'Noto Sans KR', sans-serif" font-size="14">
+  <rect width="760" height="250" rx="14" fill="#f8f7f4"/>
+  <defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#444"/></marker></defs>
+  <text x="20" y="34" font-weight="700" fill="#333">GB10 한 대 안의 파이썬 환경 셋</text>
+  <g text-anchor="middle">
+    <rect x="20" y="70" width="220" height="110" rx="10" fill="#fff" stroke="#555"/>
+    <text x="130" y="100" font-weight="700">수집 환경 (conda)</text>
+    <text x="130" y="124" font-size="12" fill="#555">로봇 CAN · 카메라</text>
+    <text x="130" y="144" font-size="12" fill="#555">키 입력 · 기록</text>
+    <text x="130" y="164" font-size="12" fill="#555">GPU 안 씀</text>
+    <rect x="400" y="52" width="340" height="62" rx="10" fill="#fff" stroke="#1f7a4d" stroke-width="2"/>
+    <text x="570" y="77" font-weight="700">정책 서버 A · PyTorch (uv venv)</text>
+    <text x="570" y="99" font-size="12" fill="#555">Python 3.10 · torch cu130 · TF 2.15 (CPU)</text>
+    <rect x="400" y="136" width="340" height="62" rx="10" fill="#fff" stroke="#1f7a4d" stroke-width="2"/>
+    <text x="570" y="161" font-weight="700">정책 서버 B · JAX (uv venv)</text>
+    <text x="570" y="183" font-size="12" fill="#555">jax 0.5.3 (cuda12 plugin) · nvcc 12.9</text>
+  </g>
+  <g stroke="#444" stroke-width="2" fill="none">
+    <path d="M240,110 H320 V83 H396" marker-start="url(#m)" marker-end="url(#m)"/>
+    <path d="M240,140 H320 V167 H396" marker-start="url(#m)" marker-end="url(#m)"/>
+  </g>
+  <text x="330" y="130" font-size="12" fill="#555">websocket</text>
+  <text x="20" y="228" font-size="13" fill="#555">· 한 번에 정책 서버 하나만 띄운다 (CPU·GPU 가 메모리를 같이 쓰는 구조)</text>
+</svg>
